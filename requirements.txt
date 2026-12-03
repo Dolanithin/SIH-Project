@@ -1,0 +1,10 @@
+pandas
+numpy
+scipy
+scikit-learn
+vaderSentiment
+streamlit
+plotly
+# optional advanced model:
+# transformers
+# torch
